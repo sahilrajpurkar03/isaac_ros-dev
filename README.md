@@ -31,8 +31,11 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 | Path | What it is |
 |---|---|
+| `tutorial-4-instructions.md` | step by step commands for tutorial 4 (Nav2) |
 | `launch/sim_cuvslam.launch.py` | cuVSLAM (stereo) + RViz |
-| `launch/sim_nvblox.launch.py` | cuVSLAM + nvblox + RViz |
+| `launch/sim_nvblox.launch.py` | cuVSLAM + nvblox + RViz (`rviz_config:=` picks the layout) |
+| `launch/sim_nav2.launch.py` | Nav2 with the nvblox costmap |
+| `config/dingo_nav2.yaml` | Nav2 parameters for the Dingo |
 | `rviz/` | saved RViz layouts |
 | `docker/Dockerfile.isaac_ros` | extra packages for the Isaac ROS dev container |
 | `joystick_teleop.py` | drive the robot with a joystick (`/cmd_vel`) |
