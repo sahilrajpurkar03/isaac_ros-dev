@@ -29,6 +29,10 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 ![nvblox output](output/nvblox.gif)
 
+**Nav2: costmaps from nvblox, path planning and autonomous driving to a goal**
+
+![Nav2 output](output/nav2.gif)
+
 ## Contents
 
 | Path | What it is |
