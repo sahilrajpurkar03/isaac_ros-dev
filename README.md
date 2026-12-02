@@ -3,6 +3,8 @@
 Launch files, RViz layouts and scripts for the Isaac ROS tutorial series on [SPARC Lab](https://www.youtube.com/@SPARCLab07).
 Isaac Sim 6.1 + Isaac ROS 3.2 (ROS 2 Humble).
 
+![Nav2 output](output/nav2.gif)
+
 ## Setup
 
 ```
@@ -27,12 +29,18 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 ![nvblox output](output/nvblox.gif)
 
+**Nav2: costmaps from nvblox, path planning and autonomous driving to a goal**
+
+![Nav2 output](output/nav2.gif)
+
 ## Contents
 
 | Path | What it is |
 |---|---|
 | `launch/sim_cuvslam.launch.py` | cuVSLAM (stereo) + RViz |
-| `launch/sim_nvblox.launch.py` | cuVSLAM + nvblox + RViz |
+| `launch/sim_nvblox.launch.py` | cuVSLAM + nvblox + RViz (`rviz_config:=` picks the layout) |
+| `launch/sim_nav2.launch.py` | Nav2 with the nvblox costmap |
+| `config/dingo_nav2.yaml` | Nav2 parameters for the Dingo |
 | `rviz/` | saved RViz layouts |
 | `docker/Dockerfile.isaac_ros` | extra packages for the Isaac ROS dev container |
 | `joystick_teleop.py` | drive the robot with a joystick (`/cmd_vel`) |

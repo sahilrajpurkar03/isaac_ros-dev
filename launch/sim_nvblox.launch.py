@@ -5,6 +5,8 @@ import os
 
 import launch
 from ament_index_python.packages import get_package_share_directory
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
 from launch_ros.actions import ComposableNodeContainer, Node
 from launch_ros.descriptions import ComposableNode
 
@@ -85,16 +87,17 @@ def generate_launch_description():
         composable_node_descriptions=[visual_slam_node, nvblox_node],
         output='screen')
 
-    # RViz with our saved layout if sim_nvblox.rviz is in the rviz folder next to the launch folder (<workspace>/rviz/), otherwise plain RViz
-    rviz_config = os.path.normpath(
-        os.path.join(os.path.dirname(os.path.realpath(__file__)), '..', 'rviz', 'sim_nvblox.rviz'))
+    # RViz with a saved layout from the rviz folder next to the launch folder (<workspace>/rviz/)
+    # default sim_nvblox.rviz (tutorial 3); tutorial 4 (Nav2) uses: rviz_config:=sim_nvblox_nav2.rviz
+    rviz_dir = os.path.normpath(os.path.join(os.path.dirname(os.path.realpath(__file__)), '..', 'rviz'))
+    rviz_config_arg = DeclareLaunchArgument('rviz_config', default_value='sim_nvblox.rviz')
     rviz = Node(
         package='rviz2',
         executable='rviz2',
-        arguments=['-d', rviz_config] if os.path.exists(rviz_config) else [],
+        arguments=['-d', PathJoinSubstitution([rviz_dir, LaunchConfiguration('rviz_config')])],
         parameters=[{'use_sim_time': True}],
         # The nvblox mesh display crashes RViz without this (RViz no longer ships the shader it asks for)
         additional_env={'ISAAC_ROS_NVBLOX_PLUGIN_FORCE_FALLBACK_MATERIAL': '1'},
         output='screen')
 
-    return launch.LaunchDescription([container, rviz])
+    return launch.LaunchDescription([rviz_config_arg, container, rviz])
