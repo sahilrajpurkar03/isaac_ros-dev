@@ -72,7 +72,7 @@ ros2 launch launch/sim_nvblox.launch.py robot:=dingo  # change robot with 'g1' o
     <td><img src="output/g1_nvblox_v3.gif" alt="Unitree G1 nvblox" width="100%"></td>
   </tr>
   <tr>
-    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_nvblox.gif" alt="Unitree Go2 nvblox" width="100%"> --></td>
+    <td><img src="output/go2_nvblox.gif" alt="Unitree Go2 nvblox" width="100%"></td>
   </tr>
 </table>
 
