@@ -17,7 +17,7 @@ Isaac Sim 6.2 + Isaac ROS 3.2 (ROS 2 Humble).
 
 ## Setup
 
-```
+```bash
 # clone this repo as your Isaac ROS workspace
 git clone https://github.com/sahilrajpurkar03/isaac_ros-dev.git ~/isaac_ros-dev
 export ISAAC_ROS_WS=~/isaac_ros-dev
@@ -31,7 +31,20 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 ## Output
 
+Open the Isaac ROS dev container (in every new terminal):
+
+```bash
+cd ${ISAAC_ROS_WS}/src/isaac_ros_common
+./scripts/run_dev.sh -b -d ${ISAAC_ROS_WS}
+```
+
+Then run the commands below inside the container, with the scene playing in Isaac Sim.
+
 ### cuVSLAM: visual odometry and sparse 3D map
+
+```bash
+ros2 launch launch/sim_cuvslam.launch.py robot:=dingo  # change robot with 'g1' or 'go2'
+```
 
 <table>
   <tr>
@@ -47,6 +60,10 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 ### nvblox: 3D mesh and 2D occupancy grid
 
+```bash
+ros2 launch launch/sim_nvblox.launch.py robot:=dingo  # change robot with 'g1' or 'go2'
+```
+
 <table>
   <tr>
     <td><img src="output/dingo_nvblox_v2.gif" alt="Clearpath Dingo nvblox" width="100%"></td>
@@ -60,6 +77,14 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 </table>
 
 ### Nav2: path planning and autonomous navigation to a goal
+
+```bash
+# terminal 1: cuVSLAM + nvblox + RViz
+ros2 launch launch/sim_nvblox.launch.py robot:=dingo rviz_config:=sim_nvblox_nav2.rviz  # change robot with 'g1' or 'go2'
+
+# terminal 2: Nav2
+ros2 launch launch/sim_nav2.launch.py robot:=dingo  # change robot with 'g1' or 'go2'
+```
 
 <table>
   <tr>
