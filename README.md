@@ -5,16 +5,13 @@ Isaac Sim 6.2 + Isaac ROS 3.2 (ROS 2 Humble).
 
 <table>
   <tr>
-    <th width="18%">Clearpath Dingo</th>
-    <td width="82%" align="center"><img src="output/nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
+    <td><img src="output/nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
   </tr>
   <tr>
-    <th width="18%">Unitree G1</th>
-    <td width="82%" align="center"><i>coming soon</i><!-- <img src="output/g1_nav2.gif" alt="Unitree G1 Nav2" width="100%"> --></td>
+    <td align="center"><b>Unitree G1</b>: <i>coming soon</i><!-- <img src="output/g1_nav2.gif" alt="Unitree G1 Nav2" width="100%"> --></td>
   </tr>
   <tr>
-    <th width="18%">Unitree Go2</th>
-    <td width="82%" align="center"><i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
+    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
   </tr>
 </table>
 
@@ -38,16 +35,13 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 <table>
   <tr>
-    <th width="18%">Clearpath Dingo</th>
-    <td width="82%" align="center"><img src="output/cuvslam.gif" alt="Clearpath Dingo cuVSLAM" width="100%"></td>
+    <td><img src="output/cuvslam.gif" alt="Clearpath Dingo cuVSLAM" width="100%"></td>
   </tr>
   <tr>
-    <th width="18%">Unitree G1</th>
-    <td width="82%" align="center"><i>coming soon</i><!-- <img src="output/g1_cuvslam.gif" alt="Unitree G1 cuVSLAM" width="100%"> --></td>
+    <td align="center"><b>Unitree G1</b>: <i>coming soon</i><!-- <img src="output/g1_cuvslam.gif" alt="Unitree G1 cuVSLAM" width="100%"> --></td>
   </tr>
   <tr>
-    <th width="18%">Unitree Go2</th>
-    <td width="82%" align="center"><i>coming soon</i><!-- <img src="output/go2_cuvslam.gif" alt="Unitree Go2 cuVSLAM" width="100%"> --></td>
+    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_cuvslam.gif" alt="Unitree Go2 cuVSLAM" width="100%"> --></td>
   </tr>
 </table>
 
@@ -55,16 +49,13 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 <table>
   <tr>
-    <th width="18%">Clearpath Dingo</th>
-    <td width="82%" align="center"><img src="output/nvblox.gif" alt="Clearpath Dingo nvblox" width="100%"></td>
+    <td><img src="output/nvblox.gif" alt="Clearpath Dingo nvblox" width="100%"></td>
   </tr>
   <tr>
-    <th width="18%">Unitree G1</th>
-    <td width="82%" align="center"><i>coming soon</i><!-- <img src="output/g1_nvblox.gif" alt="Unitree G1 nvblox" width="100%"> --></td>
+    <td align="center"><b>Unitree G1</b>: <i>coming soon</i><!-- <img src="output/g1_nvblox.gif" alt="Unitree G1 nvblox" width="100%"> --></td>
   </tr>
   <tr>
-    <th width="18%">Unitree Go2</th>
-    <td width="82%" align="center"><i>coming soon</i><!-- <img src="output/go2_nvblox.gif" alt="Unitree Go2 nvblox" width="100%"> --></td>
+    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_nvblox.gif" alt="Unitree Go2 nvblox" width="100%"> --></td>
   </tr>
 </table>
 
@@ -72,16 +63,13 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 <table>
   <tr>
-    <th width="18%">Clearpath Dingo</th>
-    <td width="82%" align="center"><img src="output/nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
+    <td><img src="output/nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
   </tr>
   <tr>
-    <th width="18%">Unitree G1</th>
-    <td width="82%" align="center"><i>coming soon</i><!-- <img src="output/g1_nav2.gif" alt="Unitree G1 Nav2" width="100%"> --></td>
+    <td align="center"><b>Unitree G1</b>: <i>coming soon</i><!-- <img src="output/g1_nav2.gif" alt="Unitree G1 Nav2" width="100%"> --></td>
   </tr>
   <tr>
-    <th width="18%">Unitree Go2</th>
-    <td width="82%" align="center"><i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
+    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
   </tr>
 </table>
 
