@@ -1,6 +1,6 @@
 # Nav2 on the nvblox costmap in Isaac Sim (Isaac ROS 3.2, ROS 2 Humble).
 # Run sim_nvblox.launch.py first (cuVSLAM + nvblox + RViz), then this file in a second terminal.
-# Pick the robot with: robot:=dingo (default) or robot:=g1 (use the same robot for sim_nvblox.launch.py)
+# Pick the robot with: robot:=dingo (default), g1 or go2 (use the same robot for sim_nvblox.launch.py)
 # The robot parameters are in config/<robot>_nav2.yaml (lines marked CHANGE and TUNE).
 # Do not run joystick_teleop.py at the same time: it also publishes /cmd_vel.
 import os
@@ -12,7 +12,7 @@ from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import LaunchConfiguration
 
 # CHANGE: add your robot here, with its own config/<robot>_nav2.yaml
-ROBOTS = ['dingo', 'g1']
+ROBOTS = ['dingo', 'g1', 'go2']
 
 
 def launch_setup(context):

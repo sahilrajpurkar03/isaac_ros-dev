@@ -1,7 +1,7 @@
 # nvblox on the Isaac Sim depth camera, with cuVSLAM as the pose source (Isaac ROS 3.2, ROS 2 Humble).
 # Lines marked CHANGE are the ones to edit for your own robot, camera topics and frame names.
 # Lines marked TUNE depend on the robot size and the camera mounting.
-# Pick the robot with: robot:=dingo (default) or robot:=g1
+# Pick the robot with: robot:=dingo (default), g1 or go2
 import os
 
 import launch
@@ -21,6 +21,8 @@ ROBOTS = {
     # G1: pelvis is about 0.75 m above the floor when standing (cuVSLAM starts here) but about 0.09 m lower
     # when walking, so the floor shows up near -0.66; the band starts about 0.2 m above it. Head about 0.55 m above the pelvis.
     'g1':    {'base_frame': 'pelvis', 'slice_height': -0.45, 'slice_min': -0.45, 'slice_max': 0.55},
+    # Go2: base is about 0.39 m above the floor; the band starts about 0.15 m above the floor and ends just above the camera
+    'go2':   {'base_frame': 'base', 'slice_height': -0.24, 'slice_min': -0.24, 'slice_max': 0.15},
 }
 
 
