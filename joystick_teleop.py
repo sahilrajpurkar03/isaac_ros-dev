@@ -33,11 +33,12 @@ from geometry_msgs.msg import Twist
 from rclpy.node import Node
 
 # speed range (min, max) at full stick for each robot: forward (m/s), side step (m/s), turn (rad/s)
-# G1 and Go2: the command ranges the walking policies were trained with (Isaac Lab, tutorial 18).
-# walking_policy_node.py clips the commands to these ranges too. The G1 was trained forward only.
+# G1 and Go2: within the command ranges the walking policies were trained with (Isaac Lab, tutorial 18);
+# walking_policy_node.py clips the commands to the trained ranges. The G1 was trained forward only.
+# G1 forward and turn are half of the trained 1.0, for calmer walking.
 ROBOTS = {
     'dingo': {'linear': (-0.5, 0.5), 'lateral': (0.0, 0.0), 'angular': (-1.0, 1.0)},
-    'g1':    {'linear': (0.0, 1.0),  'lateral': (-0.5, 0.5), 'angular': (-1.0, 1.0)},
+    'g1':    {'linear': (0.0, 0.5),  'lateral': (-0.5, 0.5), 'angular': (-0.5, 0.5)},
     'go2':   {'linear': (-1.0, 1.0), 'lateral': (-1.0, 1.0), 'angular': (-1.0, 1.0)},
 }
 
