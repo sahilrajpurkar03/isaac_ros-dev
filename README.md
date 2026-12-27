@@ -1,7 +1,7 @@
 # Isaac ROS with Isaac Sim on a Clearpath Dingo and a Unitree G1
 
 Launch files, RViz layouts and scripts for the Isaac ROS tutorial series on [SPARC Lab](https://www.youtube.com/@SPARCLab07).
-Isaac Sim 6.1 + Isaac ROS 3.2 (ROS 2 Humble).
+Isaac Sim 6.2 + Isaac ROS 3.2 (ROS 2 Humble).
 
 ![Nav2 output](output/nav2.gif)
 
