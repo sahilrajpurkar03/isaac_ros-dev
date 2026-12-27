@@ -18,8 +18,9 @@ from launch_ros.descriptions import ComposableNode
 ROBOTS = {
     # Dingo: base_link is a few cm above the floor
     'dingo': {'base_frame': 'base_link', 'slice_height': 0.1, 'slice_min': 0.05, 'slice_max': 0.4},
-    # G1: pelvis is about 0.75 m above the floor, head about 0.55 m above the pelvis
-    'g1':    {'base_frame': 'pelvis', 'slice_height': -0.65, 'slice_min': -0.65, 'slice_max': 0.55},
+    # G1: pelvis is about 0.75 m above the floor when standing (cuVSLAM starts here) but about 0.09 m lower
+    # when walking, so the floor shows up near -0.66; the band starts about 0.2 m above it. Head about 0.55 m above the pelvis.
+    'g1':    {'base_frame': 'pelvis', 'slice_height': -0.45, 'slice_min': -0.45, 'slice_max': 0.55},
 }
 
 
@@ -39,6 +40,7 @@ def launch_setup(context):
             'use_sim_time': True,
             'num_cameras': 2,
             'rectified_images': True,
+            'image_qos': 'DEFAULT',   # reliable delivery from Isaac Sim; the default (SENSOR_DATA) drops images and causes drift
             'enable_imu_fusion': False,
             'enable_localization_n_mapping': False,
             'enable_ground_constraint_in_odometry': True,
@@ -70,6 +72,11 @@ def launch_setup(context):
                 'use_sim_time': True,
                 'num_cameras': 1,
                 'use_lidar': False,
+                # NVIDIA's defaults are base_link; without the right frame nvblox publishes no mesh
+                'pose_frame': robot['base_frame'],
+                'map_clearing_frame_id': robot['base_frame'],
+                'esdf_slice_bounds_visualization_attachment_frame_id': robot['base_frame'],
+                'workspace_height_bounds_visualization_attachment_frame_id': robot['base_frame'],
                 'input_qos': 'DEFAULT',   # NVIDIA's Isaac Sim setting: reliable delivery from Isaac Sim
                 # TUNE: NVIDIA's default (7.0) deletes the map farther than 7 m from the robot; -1.0 keeps the whole map (uses more GPU memory)
                 'map_clearing_radius_m': -1.0,

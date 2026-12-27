@@ -27,6 +27,7 @@ def launch_setup(context):
             'use_sim_time': True,
             'num_cameras': 2,
             'rectified_images': True,
+            'image_qos': 'DEFAULT',   # reliable delivery from Isaac Sim; the default (SENSOR_DATA) drops images and causes drift
             'enable_imu_fusion': False,
             # robot on a flat floor: keep cuVSLAM on the ground plane (added after z drifted 0.29 m in the first loop test)
             'enable_ground_constraint_in_odometry': True,
@@ -35,8 +36,8 @@ def launch_setup(context):
             'odom_frame': 'odom',        # CHANGE: your odometry frame
             'map_frame': 'map',
             'camera_optical_frames': ['left_camera', 'right_camera'],   # CHANGE: the frame_id of your left and right camera images
-            # first test: do NOT publish transforms (Isaac Sim already publishes odom > base_link)
-            'publish_odom_to_base_tf': False,
+            # cuVSLAM is the source of odom > base_frame (switch the simulator's own odom > base_frame publisher off)
+            'publish_odom_to_base_tf': True,
             'publish_map_to_odom_tf': False,
             # RViz views of the map
             'enable_slam_visualization': True,
