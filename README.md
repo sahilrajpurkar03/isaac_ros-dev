@@ -37,10 +37,10 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 | Path | What it is |
 |---|---|
-| `launch/sim_cuvslam.launch.py` | cuVSLAM (stereo) + RViz |
-| `launch/sim_nvblox.launch.py` | cuVSLAM + nvblox + RViz (`rviz_config:=` picks the layout) |
-| `launch/sim_nav2.launch.py` | Nav2 with the nvblox costmap |
-| `config/dingo_nav2.yaml` | Nav2 parameters for the Dingo |
+| `launch/sim_cuvslam.launch.py` | cuVSLAM (stereo) + RViz (`robot:=dingo` or `g1`) |
+| `launch/sim_nvblox.launch.py` | cuVSLAM + nvblox + RViz (`robot:=dingo` or `g1`, `rviz_config:=` picks the layout) |
+| `launch/sim_nav2.launch.py` | Nav2 with the nvblox costmap (`robot:=dingo` or `g1`) |
+| `config/dingo_nav2.yaml`, `config/g1_nav2.yaml` | Nav2 parameters for the Dingo and the G1 |
 | `rviz/` | saved RViz layouts |
 | `docker/Dockerfile.isaac_ros` | extra packages for the Isaac ROS dev container |
 | `joystick_teleop.py` | drive the robot with a joystick (`/cmd_vel`) |

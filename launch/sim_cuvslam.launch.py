@@ -1,14 +1,24 @@
 # cuVSLAM stereo on the Isaac Sim cameras (Isaac ROS 3.2, ROS 2 Humble).
 # Lines marked CHANGE are the ones to edit for your own robot, camera topics and frame names.
 # Check the parameter names of your version with: ros2 param list /visual_slam_node
+# Pick the robot with: robot:=dingo (default) or robot:=g1
 import os
 
 import launch
+from launch.actions import DeclareLaunchArgument, OpaqueFunction
+from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import ComposableNodeContainer, Node
 from launch_ros.descriptions import ComposableNode
 
+# CHANGE: add your robot here (base_frame = the robot link the cameras are attached to in TF)
+ROBOTS = {
+    'dingo': {'base_frame': 'base_link'},
+    'g1':    {'base_frame': 'pelvis'},
+}
 
-def generate_launch_description():
+
+def launch_setup(context):
+    robot = ROBOTS[LaunchConfiguration('robot').perform(context)]
     visual_slam_node = ComposableNode(
         name='visual_slam_node',
         package='isaac_ros_visual_slam',
@@ -18,10 +28,10 @@ def generate_launch_description():
             'num_cameras': 2,
             'rectified_images': True,
             'enable_imu_fusion': False,
-            # wheeled robot on a flat floor: keep cuVSLAM on the ground plane (added after z drifted 0.29 m in the first loop test)
+            # robot on a flat floor: keep cuVSLAM on the ground plane (added after z drifted 0.29 m in the first loop test)
             'enable_ground_constraint_in_odometry': True,
             'enable_ground_constraint_in_slam': True,
-            'base_frame': 'base_link',   # CHANGE: your robot base frame
+            'base_frame': robot['base_frame'],   # from the ROBOTS table above
             'odom_frame': 'odom',        # CHANGE: your odometry frame
             'map_frame': 'map',
             'camera_optical_frames': ['left_camera', 'right_camera'],   # CHANGE: the frame_id of your left and right camera images
@@ -61,4 +71,11 @@ def generate_launch_description():
         parameters=[{'use_sim_time': True}],
         output='screen')
 
-    return launch.LaunchDescription([container, rviz])
+    return [container, rviz]
+
+
+def generate_launch_description():
+    return launch.LaunchDescription([
+        DeclareLaunchArgument('robot', default_value='dingo', choices=list(ROBOTS)),
+        OpaqueFunction(function=launch_setup),
+    ])
