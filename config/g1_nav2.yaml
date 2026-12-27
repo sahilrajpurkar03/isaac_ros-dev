@@ -94,7 +94,7 @@ controller_server:
       batch_size: 2000
       vx_std: 0.2
       wz_std: 0.4
-      vx_max: 0.5       # TUNE: max forward speed (m/s), same as the joystick
+      vx_max: 0.4       # TUNE: max forward speed (m/s)
       vx_min: 0.0       # the G1 walking policy only walks forward
       wz_max: 0.5       # TUNE: max turn speed (rad/s), same as the joystick
       iteration_count: 1
@@ -179,8 +179,8 @@ local_costmap:
       height: 6
       resolution: 0.05
       transform_tolerance: 0.3
-      # TUNE: robot outline in pelvis (x forward, y left); estimate for the G1 (shoulders and arms), not measured yet
-      footprint: "[ [0.15, 0.25], [0.15, -0.25], [-0.15, -0.25], [-0.15, 0.25] ]"
+      # TUNE: robot outline in pelvis (x forward, y left); measured on the G1 in Isaac Sim while walking and turning
+      footprint: "[ [0.28, 0.31], [0.28, -0.31], [-0.16, -0.31], [-0.16, 0.31] ]"
       mark_threshold: 2
       always_send_full_costmap: True
       plugins: ['nvblox_layer', 'inflation_layer']
@@ -206,7 +206,7 @@ global_costmap:
       publish_frequency: 1.0
       global_frame: map
       robot_base_frame: pelvis    # CHANGE: your robot base frame
-      footprint: "[ [0.15, 0.25], [0.15, -0.25], [-0.15, -0.25], [-0.15, 0.25] ]"   # TUNE: same as the local costmap
+      footprint: "[ [0.28, 0.31], [0.28, -0.31], [-0.16, -0.31], [-0.16, 0.31] ]"   # TUNE: same as the local costmap
       resolution: 0.05
       width: 60
       height: 60
@@ -317,7 +317,7 @@ velocity_smoother:
     smoothing_frequency: 20.0
     scale_velocities: False
     feedback: "OPEN_LOOP"
-    max_velocity: [0.5, 0.0, 0.5]     # TUNE: same limits as the controller
+    max_velocity: [0.4, 0.0, 0.5]     # TUNE: same limits as the controller
     min_velocity: [0.0, 0.0, -0.5]
     max_accel: [2.5, 0.0, 3.2]
     max_decel: [-2.5, 0.0, -3.2]

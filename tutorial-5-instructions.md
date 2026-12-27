@@ -52,7 +52,17 @@ Container terminal 3: cuVSLAM + nvblox + RViz
 cd ${ISAAC_ROS_WS}/src/isaac_ros_common
 ./scripts/run_dev.sh -b -d ${ISAAC_ROS_WS}
 
-ros2 launch launch/sim_nvblox.launch.py robot:=g1
+ros2 launch launch/sim_nvblox.launch.py robot:=g1 rviz_config:=sim_nvblox_nav2.rviz
 ```
 
 Drive the G1 around with the joystick to create the map.
+
+## Step 3: Run Nav2
+
+Container terminal 2: stop the joystick with **Ctrl+C**, then start Nav2
+
+```bash
+ros2 launch launch/sim_nav2.launch.py robot:=g1
+```
+
+In RViz, click **2D Goal Pose** and set the goal on the map. The G1 walks to the goal.
