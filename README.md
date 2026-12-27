@@ -1,4 +1,4 @@
-# Isaac ROS with Isaac Sim on a Clearpath Dingo
+# Isaac ROS with Isaac Sim on a Clearpath Dingo and a Unitree G1
 
 Launch files, RViz layouts and scripts for the Isaac ROS tutorial series on [SPARC Lab](https://www.youtube.com/@SPARCLab07).
 Isaac Sim 6.1 + Isaac ROS 3.2 (ROS 2 Humble).
@@ -33,6 +33,11 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 ![Nav2 output](output/nav2.gif)
 
+**Unitree G1 humanoid: cuVSLAM, nvblox and Nav2 with a walking policy**
+
+*Output coming soon.*
+<!-- ![G1 output](output/g1_nav2.gif) -->
+
 ## Contents
 
 | Path | What it is |
@@ -43,5 +48,6 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 | `config/dingo_nav2.yaml`, `config/g1_nav2.yaml` | Nav2 parameters for the Dingo and the G1 |
 | `rviz/` | saved RViz layouts |
 | `docker/Dockerfile.isaac_ros` | extra packages for the Isaac ROS dev container |
-| `joystick_teleop.py` | drive the robot with a joystick (`/cmd_vel`) |
-| `Dingo.usd` | Isaac Sim scene |
+| `joystick_teleop.py` | drive the robot with a joystick (`/cmd_vel`, `robot:=dingo` or `g1`) |
+| `walking_policy_node.py`, `g1/policies/` | walking policy for the G1 (`robot:=g1`) |
+| `Dingo.usd`, `G1.usd` | Isaac Sim scenes |
