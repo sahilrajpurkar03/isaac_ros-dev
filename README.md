@@ -10,9 +10,9 @@ Isaac Sim 6.2 + Isaac ROS 3.2 (ROS 2 Humble).
     <th width="33%">Unitree Go2</th>
   </tr>
   <tr>
-    <td align="center"><img src="output/nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
-    <td align="center"><i>coming soon</i><!-- <img src="output/g1_nav2.gif" alt="Unitree G1 Nav2" width="100%"> --></td>
-    <td align="center"><i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
+    <td align="center"><img src="output/dingo_preview.gif" alt="Clearpath Dingo" width="100%"></td>
+    <td align="center"><i>coming soon</i><!-- <img src="output/g1_preview.gif" alt="Unitree G1" width="100%"> --></td>
+    <td align="center"><i>coming soon</i><!-- <img src="output/go2_preview.gif" alt="Unitree Go2" width="100%"> --></td>
   </tr>
 </table>
 
@@ -34,48 +34,78 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 ### cuVSLAM: visual odometry and sparse 3D map
 
-<table>
-  <tr>
-    <th width="33%">Clearpath Dingo</th>
-    <th width="33%">Unitree G1</th>
-    <th width="33%">Unitree Go2</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="output/cuvslam.gif" alt="Clearpath Dingo cuVSLAM" width="100%"></td>
-    <td align="center"><i>coming soon</i><!-- <img src="output/g1_cuvslam.gif" alt="Unitree G1 cuVSLAM" width="100%"> --></td>
-    <td align="center"><i>coming soon</i><!-- <img src="output/go2_cuvslam.gif" alt="Unitree Go2 cuVSLAM" width="100%"> --></td>
-  </tr>
-</table>
+<details open>
+<summary><b>Clearpath Dingo</b></summary>
+
+<img src="output/cuvslam.gif" alt="Clearpath Dingo cuVSLAM" width="100%">
+
+</details>
+
+<details>
+<summary><b>Unitree G1</b></summary>
+
+*coming soon*
+<!-- <img src="output/g1_cuvslam.gif" alt="Unitree G1 cuVSLAM" width="100%"> -->
+
+</details>
+
+<details>
+<summary><b>Unitree Go2</b></summary>
+
+*coming soon*
+<!-- <img src="output/go2_cuvslam.gif" alt="Unitree Go2 cuVSLAM" width="100%"> -->
+
+</details>
 
 ### nvblox: 3D mesh and 2D occupancy grid
 
-<table>
-  <tr>
-    <th width="33%">Clearpath Dingo</th>
-    <th width="33%">Unitree G1</th>
-    <th width="33%">Unitree Go2</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="output/nvblox.gif" alt="Clearpath Dingo nvblox" width="100%"></td>
-    <td align="center"><i>coming soon</i><!-- <img src="output/g1_nvblox.gif" alt="Unitree G1 nvblox" width="100%"> --></td>
-    <td align="center"><i>coming soon</i><!-- <img src="output/go2_nvblox.gif" alt="Unitree Go2 nvblox" width="100%"> --></td>
-  </tr>
-</table>
+<details open>
+<summary><b>Clearpath Dingo</b></summary>
+
+<img src="output/nvblox.gif" alt="Clearpath Dingo nvblox" width="100%">
+
+</details>
+
+<details>
+<summary><b>Unitree G1</b></summary>
+
+*coming soon*
+<!-- <img src="output/g1_nvblox.gif" alt="Unitree G1 nvblox" width="100%"> -->
+
+</details>
+
+<details>
+<summary><b>Unitree Go2</b></summary>
+
+*coming soon*
+<!-- <img src="output/go2_nvblox.gif" alt="Unitree Go2 nvblox" width="100%"> -->
+
+</details>
 
 ### Nav2: path planning and autonomous navigation to a goal
 
-<table>
-  <tr>
-    <th width="33%">Clearpath Dingo</th>
-    <th width="33%">Unitree G1</th>
-    <th width="33%">Unitree Go2</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="output/nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
-    <td align="center"><i>coming soon</i><!-- <img src="output/g1_nav2.gif" alt="Unitree G1 Nav2" width="100%"> --></td>
-    <td align="center"><i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
-  </tr>
-</table>
+<details open>
+<summary><b>Clearpath Dingo</b></summary>
+
+<img src="output/nav2.gif" alt="Clearpath Dingo Nav2" width="100%">
+
+</details>
+
+<details>
+<summary><b>Unitree G1</b></summary>
+
+*coming soon*
+<!-- <img src="output/g1_nav2.gif" alt="Unitree G1 Nav2" width="100%"> -->
+
+</details>
+
+<details>
+<summary><b>Unitree Go2</b></summary>
+
+*coming soon*
+<!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> -->
+
+</details>
 
 ## Contents
 
