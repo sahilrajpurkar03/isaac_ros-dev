@@ -102,12 +102,13 @@ ros2 launch launch/sim_nav2.launch.py robot:=dingo  # change robot with 'g1' or 
 
 | Path | What it is |
 |---|---|
-| `launch/sim_cuvslam.launch.py` | cuVSLAM (stereo) + RViz (`robot:=dingo` or `g1`) |
-| `launch/sim_nvblox.launch.py` | cuVSLAM + nvblox + RViz (`robot:=dingo` or `g1`, `rviz_config:=` picks the layout) |
-| `launch/sim_nav2.launch.py` | Nav2 with the nvblox costmap (`robot:=dingo` or `g1`) |
-| `config/dingo_nav2.yaml`, `config/g1_nav2.yaml` | Nav2 parameters for the Dingo and the G1 |
+| `launch/sim_cuvslam.launch.py` | cuVSLAM (stereo) + RViz (`robot:=dingo`, `g1` or `go2`) |
+| `launch/sim_nvblox.launch.py` | cuVSLAM + nvblox + RViz (`robot:=dingo`, `g1` or `go2`, `rviz_config:=` picks the layout) |
+| `launch/sim_nav2.launch.py` | Nav2 with the nvblox costmap (`robot:=dingo`, `g1` or `go2`) |
+| `config/dingo_nav2.yaml`, `config/g1_nav2.yaml`, `config/go2_nav2.yaml` | Nav2 parameters for the Dingo, the G1 and the Go2 |
 | `rviz/` | saved RViz layouts |
 | `docker/Dockerfile.isaac_ros` | extra packages for the Isaac ROS dev container |
 | `joystick_teleop.py` | drive the robot with a joystick (`/cmd_vel`, `robot:=dingo`, `g1` or `go2`) |
 | `walking_policy_node.py`, `g1/policies/`, `go2/policies/` | walking policies for the G1 and the Go2 (`robot:=g1` or `go2`) |
+| `go2/mount/go2_d455_mount.stl` | D455 mount for the Go2 head (mm), already in `Go2.usd` |
 | `Dingo.usd`, `G1.usd`, `Go2.usd` | Isaac Sim scenes |

@@ -1,7 +1,7 @@
 # cuVSLAM stereo on the Isaac Sim cameras (Isaac ROS 3.2, ROS 2 Humble).
 # Lines marked CHANGE are the ones to edit for your own robot, camera topics and frame names.
 # Check the parameter names of your version with: ros2 param list /visual_slam_node
-# Pick the robot with: robot:=dingo (default) or robot:=g1
+# Pick the robot with: robot:=dingo (default), g1 or go2
 import os
 
 import launch
@@ -14,6 +14,7 @@ from launch_ros.descriptions import ComposableNode
 ROBOTS = {
     'dingo': {'base_frame': 'base_link'},
     'g1':    {'base_frame': 'pelvis'},
+    'go2':   {'base_frame': 'base'},
 }
 
 
