@@ -54,7 +54,7 @@ ros2 launch launch/sim_cuvslam.launch.py robot:=dingo  # change robot with 'g1' 
     <td><img src="output/g1_cuvslam_v3.gif" alt="Unitree G1 cuVSLAM" width="100%"></td>
   </tr>
   <tr>
-    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_cuvslam.gif" alt="Unitree Go2 cuVSLAM" width="100%"> --></td>
+    <td><img src="output/go2_cuvslam.gif" alt="Unitree Go2 cuVSLAM" width="100%"></td>
   </tr>
 </table>
 
