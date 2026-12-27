@@ -66,3 +66,16 @@ ros2 launch launch/sim_nav2.launch.py robot:=g1
 ```
 
 In RViz, click **2D Goal Pose** and set the goal on the map. The G1 walks to the goal.
+
+## Debug: Run only cuVSLAM
+
+To check only the cuVSLAM path, keep the walking policy and the joystick from Step 0 running. Stop `sim_nvblox.launch.py` first, it already starts cuVSLAM.
+
+Container terminal 3: cuVSLAM + RViz
+
+```bash
+cd ${ISAAC_ROS_WS}/src/isaac_ros_common
+./scripts/run_dev.sh -b -d ${ISAAC_ROS_WS}
+
+ros2 launch launch/sim_cuvslam.launch.py robot:=g1
+```
