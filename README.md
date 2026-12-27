@@ -1,4 +1,4 @@
-# Isaac ROS with Isaac Sim: Dingo, G1 and Go2
+# Isaac ROS with Isaac Sim: Dingo and G1
 
 Launch files, RViz layouts and scripts for the Isaac ROS tutorial series on [SPARC Lab](https://www.youtube.com/@SPARCLab07).
 Isaac Sim 6.2 + Isaac ROS 3.2 (ROS 2 Humble).
@@ -9,9 +9,6 @@ Isaac Sim 6.2 + Isaac ROS 3.2 (ROS 2 Humble).
   </tr>
   <tr>
     <td><img src="output/g1_nav2_v3.gif" alt="Unitree G1 Nav2" width="100%"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
   </tr>
 </table>
 
@@ -43,7 +40,7 @@ Then run the commands below inside the container, with the scene playing in Isaa
 ### cuVSLAM: visual odometry and sparse 3D map
 
 ```bash
-ros2 launch launch/sim_cuvslam.launch.py robot:=dingo  # change robot with 'g1' or 'go2'
+ros2 launch launch/sim_cuvslam.launch.py robot:=dingo  # change robot with 'g1'
 ```
 
 <table>
@@ -53,15 +50,12 @@ ros2 launch launch/sim_cuvslam.launch.py robot:=dingo  # change robot with 'g1' 
   <tr>
     <td><img src="output/g1_cuvslam_v3.gif" alt="Unitree G1 cuVSLAM" width="100%"></td>
   </tr>
-  <tr>
-    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_cuvslam.gif" alt="Unitree Go2 cuVSLAM" width="100%"> --></td>
-  </tr>
 </table>
 
 ### nvblox: 3D mesh and 2D occupancy grid
 
 ```bash
-ros2 launch launch/sim_nvblox.launch.py robot:=dingo  # change robot with 'g1' or 'go2'
+ros2 launch launch/sim_nvblox.launch.py robot:=dingo  # change robot with 'g1'
 ```
 
 <table>
@@ -71,19 +65,16 @@ ros2 launch launch/sim_nvblox.launch.py robot:=dingo  # change robot with 'g1' o
   <tr>
     <td><img src="output/g1_nvblox_v3.gif" alt="Unitree G1 nvblox" width="100%"></td>
   </tr>
-  <tr>
-    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_nvblox.gif" alt="Unitree Go2 nvblox" width="100%"> --></td>
-  </tr>
 </table>
 
 ### Nav2: path planning and autonomous navigation to a goal
 
 ```bash
 # terminal 1: cuVSLAM + nvblox + RViz
-ros2 launch launch/sim_nvblox.launch.py robot:=dingo rviz_config:=sim_nvblox_nav2.rviz  # change robot with 'g1' or 'go2'
+ros2 launch launch/sim_nvblox.launch.py robot:=dingo rviz_config:=sim_nvblox_nav2.rviz  # change robot with 'g1'
 
 # terminal 2: Nav2
-ros2 launch launch/sim_nav2.launch.py robot:=dingo  # change robot with 'g1' or 'go2'
+ros2 launch launch/sim_nav2.launch.py robot:=dingo  # change robot with 'g1'
 ```
 
 <table>
@@ -92,9 +83,6 @@ ros2 launch launch/sim_nav2.launch.py robot:=dingo  # change robot with 'g1' or 
   </tr>
   <tr>
     <td><img src="output/g1_nav2_v3.gif" alt="Unitree G1 Nav2" width="100%"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
   </tr>
 </table>
 
