@@ -11,7 +11,7 @@ Isaac Sim 6.2 + Isaac ROS 3.2 (ROS 2 Humble).
     <td><img src="output/g1_nav2_v3.gif" alt="Unitree G1 Nav2" width="100%"></td>
   </tr>
   <tr>
-    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
+    <td><img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"></td>
   </tr>
 </table>
 
@@ -94,7 +94,7 @@ ros2 launch launch/sim_nav2.launch.py robot:=dingo  # change robot with 'g1' or 
     <td><img src="output/g1_nav2_v3.gif" alt="Unitree G1 Nav2" width="100%"></td>
   </tr>
   <tr>
-    <td align="center"><b>Unitree Go2</b>: <i>coming soon</i><!-- <img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"> --></td>
+    <td><img src="output/go2_nav2.gif" alt="Unitree Go2 Nav2" width="100%"></td>
   </tr>
 </table>
 
