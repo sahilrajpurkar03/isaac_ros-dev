@@ -5,7 +5,7 @@ Isaac Sim 6.2 + Isaac ROS 3.2 (ROS 2 Humble).
 
 <table>
   <tr>
-    <td><img src="output/nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
+    <td><img src="output/dingo_nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
   </tr>
   <tr>
     <td align="center"><b>Unitree G1</b>: <i>coming soon</i><!-- <img src="output/g1_nav2.gif" alt="Unitree G1 Nav2" width="100%"> --></td>
@@ -35,7 +35,7 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 <table>
   <tr>
-    <td><img src="output/cuvslam.gif" alt="Clearpath Dingo cuVSLAM" width="100%"></td>
+    <td><img src="output/dingo_cuvslam.gif" alt="Clearpath Dingo cuVSLAM" width="100%"></td>
   </tr>
   <tr>
     <td align="center"><b>Unitree G1</b>: <i>coming soon</i><!-- <img src="output/g1_cuvslam.gif" alt="Unitree G1 cuVSLAM" width="100%"> --></td>
@@ -49,7 +49,7 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 <table>
   <tr>
-    <td><img src="output/nvblox.gif" alt="Clearpath Dingo nvblox" width="100%"></td>
+    <td><img src="output/dingo_nvblox.gif" alt="Clearpath Dingo nvblox" width="100%"></td>
   </tr>
   <tr>
     <td align="center"><b>Unitree G1</b>: <i>coming soon</i><!-- <img src="output/g1_nvblox.gif" alt="Unitree G1 nvblox" width="100%"> --></td>
@@ -63,7 +63,7 @@ Then follow the tutorials on the [SPARC Lab YouTube channel](https://www.youtube
 
 <table>
   <tr>
-    <td><img src="output/nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
+    <td><img src="output/dingo_nav2.gif" alt="Clearpath Dingo Nav2" width="100%"></td>
   </tr>
   <tr>
     <td align="center"><b>Unitree G1</b>: <i>coming soon</i><!-- <img src="output/g1_nav2.gif" alt="Unitree G1 Nav2" width="100%"> --></td>
